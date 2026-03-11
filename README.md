@@ -70,12 +70,12 @@ Pizza boundaries are detected using Hough Circle Transform on grayscale images.
 
 ### Metrics Explained
 
-| Metric | Description | Goal |
-|--------|-------------|------|
-| **ΔL (Delta L)** | Difference in lightness between pizza and reference | Mean → 0 |
-| **ΔE (Delta E)** | Total color distance in LAB space | Minimize |
-| **Entropy (ΔL)** | Uniformity of lightness across pizza | Minimize |
-| **Browning Index (BI)** | Maillard reaction browning measure | Match target |
+| Metric | Description |
+|--------|-------------|
+| **ΔL (Delta L)** | Difference in lightness between pizza and reference |
+| **ΔE (Delta E)** | Total color distance in LAB space |
+| **Entropy (ΔL)** | Uniformity of lightness across pizza |
+| **Browning Index (BI)** | Maillard reaction browning measure |
 
 
 ## Project Structure
