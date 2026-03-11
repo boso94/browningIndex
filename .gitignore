@@ -1,0 +1,26 @@
+# Output analisi
+output/
+
+# Immagini test (opzionale)
+*.jpg
+*.png
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Ambienti virtuali
+.env/
+.venv/
+env/
+venv/
+
+# IDE/Editor files
+.vscode/
+.idea/
+
+# File temporanei
+*.log
+*.tmp
+
+*.DS_Store
